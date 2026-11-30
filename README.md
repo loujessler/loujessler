@@ -23,25 +23,25 @@
 
 <!-- profile-stats:start -->
 
-**443 вклада** за последние 365 дней · **18** открытых репозиториев
+**445 вкладов** за последние 365 дней · **18** открытых репозиториев
 
 <details>
 <summary>Календарь и подробная статистика</summary>
 
-**311 вкладов** с 1 июня по 30 ноября 2026 года.
+**313 вкладов** с 1 июня по 30 ноября 2026 года.
 
 <picture>
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/78af10fa24754e70eab204cb72043a76e8d9b78d/assets/calendar-mobile-dark.png">
-  <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/78af10fa24754e70eab204cb72043a76e8d9b78d/assets/calendar-mobile-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/78af10fa24754e70eab204cb72043a76e8d9b78d/assets/calendar-dark.png">
-  <img src="https://raw.githubusercontent.com/loujessler/loujessler/78af10fa24754e70eab204cb72043a76e8d9b78d/assets/calendar-light.png" width="100%" alt="Числа в ячейках показывают вклады за день. По месяцам июн — 0, июл — 1, авг — 1, сен — 0, окт — 70, ноя — 239.">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/df13a5c14342a61602a2785fe2ca28d4b625a4ac/assets/calendar-mobile-dark.png">
+  <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/df13a5c14342a61602a2785fe2ca28d4b625a4ac/assets/calendar-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/df13a5c14342a61602a2785fe2ca28d4b625a4ac/assets/calendar-dark.png">
+  <img src="https://raw.githubusercontent.com/loujessler/loujessler/df13a5c14342a61602a2785fe2ca28d4b625a4ac/assets/calendar-light.png" width="100%" alt="Числа в ячейках показывают вклады за день. По месяцам июн — 0, июл — 1, авг — 1, сен — 0, окт — 70, ноя — 241.">
 </picture>
 
 | Показатель | Значение |
 | --- | ---: |
 | Текущая серия | 9 дней, с 22 ноября |
 | Самая длинная серия | 14 дней |
-| Вклады с 2017 года | 1 968 |
+| Вклады с 2017 года | 1 970 |
 | Звёзды в репозиториях | 8 |
 | Скачивания файлов релизов | 181 |
 
