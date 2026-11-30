@@ -1,49 +1,71 @@
-<picture>
-  <source media="(max-width: 800px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/header-mobile-dark.png">
-  <source media="(max-width: 800px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/header-mobile-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/header-dark.png">
-  <img src="./assets/header-light.png" width="100%" alt="Alex (@loujessler). Утилиты для macOS и Telegram-боты. На схеме из 108 светодиодов QuadCast 2 S выделена буква A.">
-</picture>
+<p>
+  <picture>
+    <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/cover-mobile.webp">
+    <img src="./assets/cover.webp" width="100%" alt="Александр Данилин — бэкенд-разработчик из Сербии.">
+  </picture>
+</p>
 
-## MacGenuity
+Разрабатываю API на Python и Django. Сейчас в **Vertical Unit** работаю над медицинской платформой. Настроил обмен событиями через RabbitMQ и SSE, чтобы изменения в данных пациента сразу появлялись в связанных разделах.
 
-Моя утилита на Swift показывает заряд мыши HyperX и состояние микрофона в строке меню macOS. В настройках можно сменить DPI у Pulsefire Haste Wireless и задать цвет каждому из [108 светодиодов QuadCast 2 S](https://github.com/loujessler/MacGenuity/blob/main/docs/quadcast-2s-protocol.md#live-lamparray-capabilities).
+[Открытые проекты](#открытые-проекты) · [Codewars](https://www.codewars.com/users/loujessler)
 
-**[Скачать для macOS 13+](https://github.com/loujessler/MacGenuity/releases/latest)** · [Исходный код](https://github.com/loujessler/MacGenuity)
+## Из опыта
 
-## Другие проекты
+**Puzzle Payments** · январь — май 2026\
+Автоматизировал перенос банковских выписок в Google Sheets. Написал парсеры для PDF, TXT, CSV и DOCX.
 
-**[TronWalletBot](https://github.com/loujessler/TronWalletBot)** — кошелёк на Python для отправки и получения TRX в Telegram.
+**Cryptex Exchange** · 2023–2024\
+Разрабатывал API для биржи и мерчантов на Django REST Framework. Подключал криптоплатежи и передавал обновления через Redis и WebSocket.
 
-**[FakeDataGenerator](https://github.com/loujessler/FakeDataGenerator)** — генератор тестовых контактов на React. Можно выбрать страну и задать частоту опечаток в именах, адресах и телефонах.
+**Gurtam** · 2022–2023\
+Подключал GPS-трекеры по TCP и UDP. Написал на Python эмулятор трекера, чтобы проверять протоколы без физического устройства.
 
-[Все репозитории](https://github.com/loujessler?tab=repositories) · [Codewars](https://www.codewars.com/users/loujessler)
+## Открытые проекты
 
-## Активность
+<p>
+  <a href="https://github.com/loujessler/MacGenuity">
+    <picture>
+      <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/macgenuity-mobile.webp">
+      <img src="./assets/macgenuity.webp" width="100%" alt="MacGenuity — исходный код утилиты для периферии HyperX в macOS. На панели мыши видны заряд, DPI и подсветка.">
+    </picture>
+  </a>
+</p>
+
+Написал утилиту на Swift, чтобы видеть заряд мыши и состояние микрофона в строке меню. В настройках можно менять DPI и подсветку. [Скачать для macOS 13+](https://github.com/loujessler/MacGenuity/releases/latest)
+
+**[TronWalletBot](https://github.com/loujessler/TronWalletBot)** · Python\
+Telegram-кошелёк для отправки и получения TRX.
+
+**[FakeDataGenerator](https://github.com/loujessler/FakeDataGenerator)** · React\
+Генератор тестовых контактов. Можно выбрать страну и частоту опечаток в именах, адресах и телефонах.
+
+[Все репозитории](https://github.com/loujessler?tab=repositories)
+
+## Активность на GitHub
 
 <!-- profile-stats:start -->
 
-**445 вкладов** за последние 365 дней · **18** открытых репозиториев
+**450 вкладов** за последние 365 дней · **18** открытых репозиториев
 
 <details>
 <summary>Календарь и подробная статистика</summary>
 
-**313 вкладов** с 1 июня по 30 ноября 2026 года.
+**318 вкладов** с 1 июня по 30 ноября 2026 года.
 
 <picture>
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/df13a5c14342a61602a2785fe2ca28d4b625a4ac/assets/calendar-mobile-dark.png">
-  <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/df13a5c14342a61602a2785fe2ca28d4b625a4ac/assets/calendar-mobile-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/df13a5c14342a61602a2785fe2ca28d4b625a4ac/assets/calendar-dark.png">
-  <img src="https://raw.githubusercontent.com/loujessler/loujessler/df13a5c14342a61602a2785fe2ca28d4b625a4ac/assets/calendar-light.png" width="100%" alt="Числа в ячейках показывают вклады за день. По месяцам июн — 0, июл — 1, авг — 1, сен — 0, окт — 70, ноя — 241.">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/calendar-mobile-dark.png">
+  <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/calendar-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/calendar-dark.png">
+  <img src="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/calendar-light.png" width="100%" alt="Числа в ячейках показывают вклады за день. По месяцам июн — 0, июл — 1, авг — 1, сен — 0, окт — 70, ноя — 246.">
 </picture>
 
 | Показатель | Значение |
 | --- | ---: |
 | Текущая серия | 9 дней, с 22 ноября |
 | Самая длинная серия | 14 дней |
-| Вклады с 2017 года | 1 970 |
+| Вклады с 2017 года | 1 975 |
 | Звёзды в репозиториях | 8 |
-| Скачивания файлов релизов | 181 |
+| Скачивания файлов релизов | 189 |
 
 </details>
 

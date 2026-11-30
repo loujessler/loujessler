@@ -14,28 +14,28 @@ SCALE = 2
 @dataclass(frozen=True)
 class Palette:
     paper: str
-    ink: str
     secondary: str
-    rule: str
-    faint: str
-    accent: str
     heat: tuple
 
 
-LIGHT = Palette("#f4f2eb", "#1e2221", "#4b514e", "#a6aaa2", "#d4d6cc", "#a73929", (
-    ("#e8e8e1", "#555b54"), ("#d2d4cb", "#242825"), ("#afb4a9", "#232723"),
-    ("#62685f", "#ffffff"), ("#843e32", "#ffffff"),
+LIGHT = Palette("#f5f7fc", "#4b5870", (
+    ("#e9edf5", "#535e72"), ("#d6e2ff", "#293c6c"), ("#9ab7ff", "#152f66"),
+    ("#4568c3", "#ffffff"), ("#1f3d96", "#ffffff"),
 ))
-DARK = Palette("#1b1e1d", "#f1f0e9", "#c1c4bc", "#767c74", "#42483f", "#f69477", (
-    ("#282c2a", "#b9bdb6"), ("#3d443f", "#ecf0e8"), ("#59625b", "#ffffff"),
-    ("#a5aba1", "#141916"), ("#e7977e", "#191d1a"),
+DARK = Palette("#101827", "#b3c2dd", (
+    ("#1a2538", "#a3b2cb"), ("#283c65", "#dce7ff"), ("#3a5794", "#ffffff"),
+    ("#819fea", "#121c32"), ("#bdcfff", "#11213c"),
 ))
 
 
 @lru_cache(maxsize=64)
 def font(size, face):
-    filename = "InstrumentSerif-Regular.ttf" if face == "serif" else "IBMPlexMono-Medium.ttf"
-    return ImageFont.truetype(FONTS / filename, round(size * SCALE))
+    pixels = round(size * SCALE)
+    if face == "mono":
+        return ImageFont.truetype(FONTS / "IBMPlexMono-Medium.ttf", pixels)
+    result = ImageFont.truetype(FONTS / "Inter.ttf", pixels)
+    result.set_variation_by_axes([32, 660] if face == "display" else [20, 520])
+    return result
 
 
 class Canvas:
@@ -47,15 +47,9 @@ class Canvas:
     def rect(self, box, color):
         self.draw.rectangle(tuple(round(v * SCALE) for v in box), fill=color)
 
-    def dot(self, x, y, radius, color):
-        self.draw.ellipse(tuple(round(v * SCALE) for v in (x-radius, y-radius, x+radius, y+radius)), fill=color)
-
     def line(self, points, color, weight=1):
         self.draw.line([(round(x * SCALE), round(y * SCALE)) for x, y in points],
                        fill=color, width=max(1, round(weight * SCALE)), joint="curve")
-
-    def polygon(self, points, color):
-        self.draw.polygon([(round(x * SCALE), round(y * SCALE)) for x, y in points], fill=color)
 
     def text(self, x, y, value, size, color, *, face="mono", anchor="lt"):
         self.draw.text((round(x * SCALE), round(y * SCALE)), value,
