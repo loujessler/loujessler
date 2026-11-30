@@ -1,75 +1,101 @@
-from drawing import BLUE, CORAL, INK, MUTED, OCHRE, PAPER, PURPLE, RED, Canvas, icon, panel, sticker, width
+from math import atan2, cos, pi, radians, sin
+
+from drawing import Canvas, DARK, LIGHT
 
 
-CHIPS = (("macOS и Swift", BLUE), ("Telegram-боты", OCHRE),
-         ("React", PURPLE), ("Тестовые данные", RED))
-LINKS = (
-    ("macgenuity", "MacGenuity", "desktop", RED),
-    ("tronwalletbot", "TronWalletBot", "plane", PURPLE),
-    ("codewars", "Codewars", "code", BLUE),
-    ("repositories", "Репозитории", "folder", "#272641"),
+# Measured QuadCast 2 S lamp centers in mm, relative to the cylinder axis.
+# Source: MacGenuity/Domain/QuadCast2SLighting.swift, QuadCast2SLampLayout.
+COLUMNS = (
+    (-9.5, -16.4), (-16.5, -9.5), (-19, 0), (-16.5, 9.5), (-9.5, 16.5), (0, 19),
+    (9.5, 16.5), (16.5, 9.5), (19, 0), (16.5, -9.5), (9.5, -16.4), (0, -19),
 )
+ROWS = (17.4, 27.8, 38.2, 48.6, 59.1, 69.5, 79.9, 90.3, 100.7)
+LETTER = (".....", ".###.", "#...#", "#...#", "#####", "#...#", "#...#", "#...#", ".....")
 
 
-def monogram(size):
-    mark = Canvas(size, size)
-    mark.rect((8, 9, size-1, size-1), "#f06b49", size*0.21, INK, 2.5)
-    mark.rect((1, 1, size-8, size-8), "#f7f3e8", size*0.2, "#201d19", size*0.077)
-    mark.text((size-7)/2, (size-9)/2, "A", size*0.76, "#221f1b", anchor="mm")
-    return mark
+def lit(column, row):
+    return 3 <= column <= 7 and LETTER[row][column-3] == "#"
 
 
-def cover(mobile):
-    canvas = panel(420, 320) if mobile else panel(1120, 310)
-    logo_size = 70 if mobile else 119
-    canvas.place(monogram(logo_size), 20 if mobile else 53, 66 if mobile else 54)
+def lamp_array(canvas, palette, cx, cy, scale):
+    yaw, elevation, tilt = map(radians, (-12, 22, 51))
 
-    title_size = 36 if mobile else 66
-    title_x, baseline = (102, 116) if mobile else (216, 135)
-    greeting = "Привет, я"
-    name_x = title_x + width(greeting, title_size) + (8 if mobile else 13)
-    pad = 8 if mobile else 13
-    box_top = baseline - title_size*0.94
-    canvas.rect((name_x, box_top, name_x + width("Alex", title_size) + 2*pad,
-                 baseline + title_size*0.19), RED, 10 if mobile else 15)
-    canvas.text(title_x, baseline, greeting, title_size, anchor="ls")
-    canvas.text(name_x+pad, baseline, "Alex", title_size, anchor="ls")
+    def depth(x, y):
+        return -x*sin(yaw) + y*cos(yaw)
 
-    tag_w, tag_h, tag_size = (131, 36, 18) if mobile else (167, 55, 23)
-    tag = sticker(tag_w, tag_h, CORAL, 11)
-    tag.text((tag_w-3)/2, (tag_h-5)/2, "@loujessler", tag_size, INK, anchor="mm")
-    canvas.place(tag, canvas.w-tag_w-(22 if mobile else 37), 15 if mobile else 36, -5)
+    def project(x, y, z):
+        u = x*cos(yaw) + y*sin(yaw)
+        v = (z-59.05)*cos(elevation) + depth(x, y)*sin(elevation)
+        return cx + scale*(u*cos(tilt)-v*sin(tilt)), cy + scale*(u*sin(tilt)+v*cos(tilt))
+
+    def rim(z, front, color, weight):
+        start = yaw if front else yaw+pi
+        angles = [start + pi*i/64 for i in range(65)]
+        canvas.line([project(19*cos(a), 19*sin(a), z) for a in angles], color, weight)
+
+    ends = (ROWS[0]-4, ROWS[-1]+4)
+    for z in ends:
+        rim(z, False, palette.rule, 0.8)
+    for angle in (yaw, yaw+pi):
+        x, y = 19*cos(angle), 19*sin(angle)
+        canvas.line([project(x, y, z) for z in ends], palette.rule, 1)
+
+    # Draw rear columns first. Every pad is tangent to the cylindrical surface.
+    for col, (x, y) in sorted(enumerate(COLUMNS), key=lambda c: depth(*c[1])):
+        front = depth(x, y) > 0
+        canvas.line([project(x, y, z) for z in ends], palette.rule if front else palette.faint, 0.8)
+        angle = atan2(y, x)
+        tx, ty = -sin(angle), cos(angle)
+        for row, z in enumerate(ROWS):
+            active = lit(col, row)
+            r = 2.5 if active else 1.5
+            corners = ((-r, -r), (r, -r), (r, r), (-r, r))
+            pad = [project(x+u*tx, y+u*ty, z+v) for u, v in corners]
+            color = palette.accent if active else palette.secondary if front else palette.rule
+            canvas.polygon(pad, color)
+    for z in ends:
+        rim(z, True, palette.ink, 1.2)
+
+
+def flat_layout(canvas, palette, x, y):
+    for col in range(len(COLUMNS)):
+        for row in range(len(ROWS)):
+            xx, yy = x+12*col, y+12*row
+            if lit(col, row):
+                canvas.rect((xx-3, yy-3, xx+3, yy+3), palette.accent)
+            else:
+                canvas.dot(xx, yy, 1.8, palette.secondary)
+
+
+def cover(mobile, theme, palette):
+    w, h = (400, 228) if mobile else (1120, 310)
+    page = Canvas(w, h, palette.paper)
+    left, rule_y = (19, 162) if mobile else (42, 249)
+    page.text(left, 21 if mobile else 30, "@loujessler", 18 if mobile else 19, palette.secondary)
+    page.text(left-2, 140 if mobile else 212, "Alex", 106 if mobile else 184,
+              palette.ink, face="serif", anchor="ls")
 
     if mobile:
-        canvas.text(22, 150, "Разрабатываю MacGenuity", 20, MUTED, "body")
-        canvas.text(22, 176, "для мышей и микрофонов HyperX.", 20, MUTED, "body")
+        lamp_array(page, palette, 299, 80, 1.52)
     else:
-        canvas.text(217, 174, "Разрабатываю MacGenuity для мышей и микрофонов HyperX.", 23, MUTED, "body")
+        lamp_array(page, palette, 724, 126, 2.58)
+        page.line([(849, 126), (887, 126), (880, 122)], palette.rule, 1.2)
+        page.line([(887, 126), (880, 130)], palette.rule, 1.2)
+        flat_layout(page, palette, 920, 78)
 
-    x = title_x
-    for i, (label, color) in enumerate(CHIPS):
-        size = 16.5 if mobile else 18
-        w = 184 if mobile else round(width(label, size) + 33)
-        chip = sticker(w, 41 if mobile else 45, color, 11)
-        chip.text((w-4)/2, (chip.h-5)/2, label, size, anchor="mm")
-        if mobile:
-            canvas.place(chip, 21 + (i%2)*194, 216 + (i//2)*46)
-        else:
-            canvas.place(chip, x, 218)
-            x += w+12
-    canvas.save("cover-mobile.png" if mobile else "cover.png")
-
-
-def navigation():
-    for slug, label, symbol, color in LINKS:
-        w = round(width(label, 18) + 58)
-        button = sticker(w, 46, color, 12)
-        icon(button, symbol, 13, 10, 23, PAPER, INK)
-        button.text(43, 20, label, 18, anchor="lm")
-        button.save(f"link-{slug}.png")
+    page.line([(left, rule_y), (w-left, rule_y)], palette.rule)
+    if mobile:
+        page.text(left, 174, "Утилиты для macOS", 17.5, palette.ink)
+        page.text(left, 198, "и Telegram-боты", 17.5, palette.ink)
+        page.text(w-left, 174, "QuadCast 2 S", 16, palette.secondary, anchor="rt")
+        page.text(w-left, 198, "12 × 9 LED", 16, palette.secondary, anchor="rt")
+    else:
+        page.text(left, 273, "Утилиты для macOS и Telegram-боты", 20, palette.ink)
+        page.text(w-left, 274, "QuadCast 2 S  /  12 × 9 LED", 18, palette.secondary, anchor="rt")
+    page.save(f"header-{'mobile-' if mobile else ''}{theme}.png")
 
 
 if __name__ == "__main__":
-    cover(False)
-    cover(True)
-    navigation()
+    for name, colors in (("light", LIGHT), ("dark", DARK)):
+        cover(False, name, colors)
+        cover(True, name, colors)

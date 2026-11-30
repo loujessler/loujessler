@@ -1,45 +1,50 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/cover-mobile.png">
-    <img src="./assets/cover.png" alt="Привет, я Alex (@loujessler). Разрабатываю MacGenuity для мышей и микрофонов HyperX. Мои проекты — macOS и Swift, Telegram-боты, React и тестовые данные." width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/loujessler/MacGenuity"><img src="./assets/link-macgenuity.png" width="123" height="35" alt="MacGenuity"></a>&nbsp;
-  <a href="https://github.com/loujessler/TronWalletBot"><img src="./assets/link-tronwalletbot.png" width="143" height="35" alt="TronWalletBot"></a>&nbsp;
-  <a href="https://www.codewars.com/users/loujessler"><img src="./assets/link-codewars.png" width="111" height="35" alt="Codewars"></a>&nbsp;
-  <a href="https://github.com/loujessler?tab=repositories"><img src="./assets/link-repositories.png" width="137" height="35" alt="Все репозитории"></a>
-</p>
-
-<!-- profile-stats:start -->
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/81be1221a57a6ba308979797bb58df333eceb66f/assets/stats-mobile.png">
-    <img src="https://raw.githubusercontent.com/loujessler/loujessler/81be1221a57a6ba308979797bb58df333eceb66f/assets/stats.png" width="100%" alt="Статистика GitHub на 30 ноя 2026. За 365 дней — 439 вкладов. Текущая серия — 9 дней, рекорд — 14 дней. С 2017 года — 1 964 вклада. Публичные репозитории — 17, звёзды — 8, скачивания файлов публичных релизов — 179.">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/81be1221a57a6ba308979797bb58df333eceb66f/assets/activity-mobile.png">
-    <img src="https://raw.githubusercontent.com/loujessler/loujessler/81be1221a57a6ba308979797bb58df333eceb66f/assets/activity.png" width="100%" alt="Календарь с 1 июн 2026 по 30 ноя 2026. Всего 307 вкладов. В ячейках указано число вкладов за день.">
-  </picture>
-</p>
-
-<!-- profile-stats:end -->
+<picture>
+  <source media="(max-width: 800px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/header-mobile-dark.png">
+  <source media="(max-width: 800px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/header-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/header-dark.png">
+  <img src="./assets/header-light.png" width="100%" alt="Alex (@loujessler). Утилиты для macOS и Telegram-боты. На схеме из 108 светодиодов QuadCast 2 S выделена буква A.">
+</picture>
 
 ## MacGenuity
 
-Разрабатываю на Swift утилиту для мышей и микрофонов HyperX. Она показывает заряд мыши прямо в строке меню macOS. Оттуда же можно сменить DPI, настроить подсветку и проверить, включён ли микрофон.
+Моя утилита на Swift показывает заряд мыши HyperX и состояние микрофона в строке меню macOS. В настройках можно сменить DPI у Pulsefire Haste Wireless и задать цвет каждому из [108 светодиодов QuadCast 2 S](https://github.com/loujessler/MacGenuity/blob/main/docs/quadcast-2s-protocol.md#live-lamparray-capabilities).
 
-[Скачать для macOS](https://github.com/loujessler/MacGenuity/releases/latest) · [Исходный код](https://github.com/loujessler/MacGenuity)
+**[Скачать для macOS 13+](https://github.com/loujessler/MacGenuity/releases/latest)** · [Исходный код](https://github.com/loujessler/MacGenuity)
 
 ## Другие проекты
 
-**[TronWalletBot](https://github.com/loujessler/TronWalletBot)** · Python<br>
-Кошелёк в Telegram для отправки и получения TRX.
+**[TronWalletBot](https://github.com/loujessler/TronWalletBot)** — кошелёк на Python для отправки и получения TRX в Telegram.
 
-**[FakeDataGenerator](https://github.com/loujessler/FakeDataGenerator)** · React<br>
-Генератор имён, адресов и телефонов для тестов. Можно выбрать страну и добавить в данные опечатки.
+**[FakeDataGenerator](https://github.com/loujessler/FakeDataGenerator)** — генератор тестовых контактов на React. Можно выбрать страну и задать частоту опечаток в именах, адресах и телефонах.
+
+[Все репозитории](https://github.com/loujessler?tab=repositories) · [Codewars](https://www.codewars.com/users/loujessler)
+
+## Активность
+
+<!-- profile-stats:start -->
+
+**443 вклада** за последние 365 дней · **18** открытых репозиториев
+
+<details>
+<summary>Календарь и подробная статистика</summary>
+
+**311 вкладов** с 1 июня по 30 ноября 2026 года.
+
+<picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/78af10fa24754e70eab204cb72043a76e8d9b78d/assets/calendar-mobile-dark.png">
+  <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/78af10fa24754e70eab204cb72043a76e8d9b78d/assets/calendar-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/78af10fa24754e70eab204cb72043a76e8d9b78d/assets/calendar-dark.png">
+  <img src="https://raw.githubusercontent.com/loujessler/loujessler/78af10fa24754e70eab204cb72043a76e8d9b78d/assets/calendar-light.png" width="100%" alt="Числа в ячейках показывают вклады за день. По месяцам июн — 0, июл — 1, авг — 1, сен — 0, окт — 70, ноя — 239.">
+</picture>
+
+| Показатель | Значение |
+| --- | ---: |
+| Текущая серия | 9 дней, с 22 ноября |
+| Самая длинная серия | 14 дней |
+| Вклады с 2017 года | 1 968 |
+| Звёзды в репозиториях | 8 |
+| Скачивания файлов релизов | 181 |
+
+</details>
+
+<!-- profile-stats:end -->
