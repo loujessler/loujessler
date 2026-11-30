@@ -5,3 +5,5 @@
 
 **Alexander Danilin**\
 I build Python backends that connect payment systems, automate bank statement imports, and stream live data.
+
+At Vertical Unit, I build tools for managing patient records. [MacGenuity](https://github.com/loujessler/MacGenuity) is my macOS menu bar app for HyperX mice and microphones.
