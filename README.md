@@ -16,15 +16,15 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/bc7e4114f58ed099eb952829356eec8a2dc4629f/assets/stats-mobile.png">
-    <img src="https://raw.githubusercontent.com/loujessler/loujessler/bc7e4114f58ed099eb952829356eec8a2dc4629f/assets/stats.png" width="100%" alt="Статистика GitHub на 29 ноя 2026. За 365 дней — 412 вкладов. Текущая серия — 8 дней, рекорд — 14 дней. С 2017 года — 1 937 вкладов. Публичные репозитории — 17, звёзды — 8, скачивания файлов публичных релизов — 141.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/81be1221a57a6ba308979797bb58df333eceb66f/assets/stats-mobile.png">
+    <img src="https://raw.githubusercontent.com/loujessler/loujessler/81be1221a57a6ba308979797bb58df333eceb66f/assets/stats.png" width="100%" alt="Статистика GitHub на 30 ноя 2026. За 365 дней — 439 вкладов. Текущая серия — 9 дней, рекорд — 14 дней. С 2017 года — 1 964 вклада. Публичные репозитории — 17, звёзды — 8, скачивания файлов публичных релизов — 179.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/bc7e4114f58ed099eb952829356eec8a2dc4629f/assets/activity-mobile.png">
-    <img src="https://raw.githubusercontent.com/loujessler/loujessler/bc7e4114f58ed099eb952829356eec8a2dc4629f/assets/activity.png" width="100%" alt="Календарь с 1 июн 2026 по 29 ноя 2026. Всего 280 вкладов. В ячейках указано число вкладов за день.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/81be1221a57a6ba308979797bb58df333eceb66f/assets/activity-mobile.png">
+    <img src="https://raw.githubusercontent.com/loujessler/loujessler/81be1221a57a6ba308979797bb58df333eceb66f/assets/activity.png" width="100%" alt="Календарь с 1 июн 2026 по 30 ноя 2026. Всего 307 вкладов. В ячейках указано число вкладов за день.">
   </picture>
 </p>
 
