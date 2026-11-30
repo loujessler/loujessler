@@ -7,7 +7,7 @@
 
 Разрабатываю API на Python и Django. Сейчас в **Vertical Unit** работаю над медицинской платформой. Настроил обмен событиями через RabbitMQ и SSE, чтобы изменения в данных пациента сразу появлялись в связанных разделах.
 
-[Открытые проекты](#открытые-проекты) · [Codewars](https://www.codewars.com/users/loujessler)
+[Открытые проекты](#user-content-открытые-проекты) · [Codewars](https://www.codewars.com/users/loujessler)
 
 ## Из опыта
 
