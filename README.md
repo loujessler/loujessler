@@ -45,27 +45,27 @@ Telegram-кошелёк для отправки и получения TRX.
 
 <!-- profile-stats:start -->
 
-**450 вкладов** за последние 365 дней · **18** открытых репозиториев
+**451 вклад** за последние 365 дней · **18** открытых репозиториев
 
 <details>
 <summary>Календарь и подробная статистика</summary>
 
-**318 вкладов** с 1 июня по 30 ноября 2026 года.
+**319 вкладов** с 1 июня по 30 ноября 2026 года.
 
 <picture>
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/calendar-mobile-dark.png">
-  <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/calendar-mobile-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/calendar-dark.png">
-  <img src="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/calendar-light.png" width="100%" alt="Числа в ячейках показывают вклады за день. По месяцам июн — 0, июл — 1, авг — 1, сен — 0, окт — 70, ноя — 246.">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/19210fa280062288babe2d2b38dde97b4e5814e8/assets/calendar-mobile-dark.png">
+  <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/19210fa280062288babe2d2b38dde97b4e5814e8/assets/calendar-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/19210fa280062288babe2d2b38dde97b4e5814e8/assets/calendar-dark.png">
+  <img src="https://raw.githubusercontent.com/loujessler/loujessler/19210fa280062288babe2d2b38dde97b4e5814e8/assets/calendar-light.png" width="100%" alt="Числа в ячейках показывают вклады за день. По месяцам июн — 0, июл — 1, авг — 1, сен — 0, окт — 70, ноя — 247.">
 </picture>
 
 | Показатель | Значение |
 | --- | ---: |
 | Текущая серия | 9 дней, с 22 ноября |
 | Самая длинная серия | 14 дней |
-| Вклады с 2017 года | 1 975 |
+| Вклады с 2017 года | 1 976 |
 | Звёзды в репозиториях | 8 |
-| Скачивания файлов релизов | 189 |
+| Скачивания файлов релизов | 192 |
 
 </details>
 
