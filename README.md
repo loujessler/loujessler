@@ -1,9 +1,17 @@
-<picture>
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/c76829b4ebd653b960565bc9d01f88bef3d3e3fc/assets/signal-mobile-dark.webp">
-  <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/c76829b4ebd653b960565bc9d01f88bef3d3e3fc/assets/signal-mobile-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/c76829b4ebd653b960565bc9d01f88bef3d3e3fc/assets/signal-dark.webp">
-  <img src="./assets/signal-light.webp" width="100%" alt="loujessler. The signature flows into the waveform of my handle in Morse code.">
-</picture>
+<div>
+  <a href="https://cdn.jsdelivr.net/gh/loujessler/loujessler@c76829b4ebd653b960565bc9d01f88bef3d3e3fc/assets/loujessler-signal.wav#gh-light-mode-only">
+    <picture>
+      <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/c76829b4ebd653b960565bc9d01f88bef3d3e3fc/assets/signal-mobile-light.webp">
+      <img src="./assets/signal-light.webp" width="100%" alt="Listen to loujessler, an eight-second signature in Morse code.">
+    </picture>
+  </a>
+  <a href="https://cdn.jsdelivr.net/gh/loujessler/loujessler@c76829b4ebd653b960565bc9d01f88bef3d3e3fc/assets/loujessler-signal.wav#gh-dark-mode-only">
+    <picture>
+      <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/c76829b4ebd653b960565bc9d01f88bef3d3e3fc/assets/signal-mobile-dark.webp">
+      <img src="./assets/signal-dark.webp" width="100%" alt="Listen to loujessler, an eight-second signature in Morse code.">
+    </picture>
+  </a>
+</div>
 
 **Alexander Danilin**\
 I build Python backends that connect payment systems, automate bank statement imports, and stream live data.
