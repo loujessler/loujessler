@@ -1,10 +1,10 @@
-<h2>
+<div>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loujessler/loujessler/main/assets/signature-dark.webp">
     <img align="right" src="./assets/signature-light.webp" width="116" height="33" alt="">
   </picture>
-  Alexander Danilin
-</h2>
+  <h2>Alexander Danilin</h2>
+</div>
 
 **Python backend engineer** · Serbia
 
